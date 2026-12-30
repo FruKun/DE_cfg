@@ -1,0 +1,197 @@
+config_version = 14
+
+[audio]
+sound_volume = 0.4999999888241291
+
+[bar.default]
+compositor_blur = false
+end = [ "tray", "clipboard", "keyboard_layout", "network", "bluetooth", "volume", "brightness", "battery", "notifications" ]
+margin_ends = 0
+panel_overlap = 0
+radius = 0
+shadow = false
+start = [ "launcher", "ram", "sysmon", "workspaces" ]
+thickness = 24
+
+[idle]
+behavior_order = [ "screen-off", "lock", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 200.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 1800.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 200.0
+
+[location]
+address = "Yekaterinburg, Russia"
+
+[lockscreen]
+blur_intensity = 0.0
+edge_smoothness = 0.0
+tint_intensity = 0.0
+transition_duration = 100
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-login-box@winit",
+    "lockscreen-login-box@DP-3",
+    "lockscreen-login-box@DP-2",
+    "lockscreen-widget-0000000000000001"
+]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-3"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-3"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-3".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@winit"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 637.0
+    cy = 856.0
+    output = "winit"
+    placement_height = 1038.0
+    placement_width = 1273.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@winit".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 540.0
+    output = "DP-3"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
+
+[notification]
+follow_focused_output = true
+keep_dismissed_in_history = false
+max_visible = 2
+scale = 0.80000000447034836
+
+[osd.kinds]
+media = false
+
+[shell]
+offline_mode = false
+polkit_agent = true
+screen_time_enabled = true
+
+[system.monitor]
+cpu_poll_seconds = 5
+gpu_poll_seconds = 10
+memory_poll_seconds = 5
+network_poll_seconds = 5
+
+[theme]
+builtin = "Dracula"
+community_palette = "Ayu Red"
+mode = "dark"
+shell_mode = "dark"
+source = "builtin"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop" ]
+    community_ids = [ "brave", "discord", "obsidian", "steam" ]
+    enable_community_templates = false
+
+[wallpaper.default]
+path = "/home/frukun/Изображения/wall-329.png"
+
+[wallpaper.last]
+path = "/home/frukun/Изображения/wall-329.png"
+
+[wallpaper.monitors.DP-2]
+path = "/home/frukun/Изображения/wall-329.png"
+
+[wallpaper.monitors.DP-3]
+path = "/home/frukun/Изображения/wall-329.png"
+
+[widget.clock]
+format = "{:%H:%M %d %B %Y}"
+tooltip_format = "{:%H:%M:%S %A %d-%m-%Y}"

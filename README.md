@@ -12,7 +12,3 @@ nano ~/DE_cfg/package-list-aur
 ~/DE_cfg/install.sh
 ~/DE_cfg/install-packages.sh
 ```
-## delete cfg
-```sh
-~/DE_cfg/uninstall-cfg.sh
-```

@@ -29,6 +29,12 @@ setopt NO_HIST_BEEP
 
 bindkey -e
 
+bindkey '\e[H' beginning-of-line
+bindkey '\e[F' end-of-line
+bindkey '\e[3~' delete-char
+bindkey '^[[3;5~' kill-word
+
+
 # source
 source $ZDOTDIR/zsh.d/aliases.zsh
 source $ZDOTDIR/zsh.d/exec.zsh

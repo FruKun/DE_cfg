@@ -17,6 +17,11 @@ layer-rule {
 }
 
 window-rule {
+    match app-id="^steam_app"
+    // variable-refresh-rate true
+}
+
+window-rule {
     match app-id=r#"firefox$"# title="^Picture-in-Picture$"
     match app-id="zen" title="^Picture-in-Picture$"
     match app-id="chromium" title="^Picture-in-Picture$"
@@ -27,14 +32,77 @@ window-rule {
 }
 
 window-rule {
-    match app-id="Thunar"
+    match app-id="thunar"
+    match app-id="pcmanfm-qt"
     match app-id="blueman-manager"
     match app-id="org.pulseaudio.pavucontrol"
     match app-id="^nm-connection"
     open-floating true
-    default-column-width { fixed  1160; }
-    default-window-height { fixed 640; }
+    default-column-width { fixed  1152; }
+    default-window-height { fixed 648; }
 }
 
+window-rule {
+    match app-id="thunar" title="^Создать"
+    match app-id="pcmanfm-qt" title="^Создать"
+    open-floating true
+    default-column-width { fixed 352; }
+    default-window-height { fixed 198; }
+}
 
+window-rule {
+    match title="Действия над файлами"
+    open-floating true
+    default-column-width { fixed 520; }
+    default-window-height { fixed 220; }
+}
+window-rule {
+    match app-id="steam" title="Friends List"
+    open-floating true
+    default-column-width { fixed 300; }
+    default-window-height { fixed 680; }
+}
+window-rule {
+    match app-id="steam" title="^notification"
+    open-floating true
+    open-focused false
+    default-floating-position x=0 y=0 relative-to="bottom-right"
+}
+window-rule {
+    match app-id="awakened-poe-trade"
+    match app-id="exiled-exchange-2"
+    open-fullscreen false
+    open-floating true
+    tiled-state false
+    default-floating-position x=0 y=0 relative-to="bottom-left"
+    geometry-corner-radius 0
+    focus-ring {
+        off
+    }
+    shadow {
+        off
+    }
+    opacity 0.85
+    draw-border-with-background false
+    clip-to-geometry false 
+    default-column-width { fixed 1920; }
+    default-window-height { fixed 1080; }
+}
+  // noctalia
+window-rule {
+  // Clips window contents to the rounded corner boundaries.
+  clip-to-geometry true
+}
 
+// Floating Noctalia settings window.
+window-rule {
+  match app-id="dev.noctalia.Noctalia"
+  open-floating true
+  default-column-width { fixed 1080; }
+  default-window-height { fixed 920; }
+}
+
+debug {
+  // Allows notification actions and window activation from Noctalia.
+  honor-xdg-activation-with-invalid-serial
+}

@@ -1,7 +1,15 @@
 include "rules.kdl"
 include "binds.kdl"
+include "monitors.kdl"
 
-spawn-sh-at-startup "wl-paste --watch cliphist store"
+spawn-at-startup "noctalia"
+
+environment {
+    WAYLAND_DISPLAY "wayland-1"
+    XDG_SESSION_TYPE "wayland"
+    XDG_CURRENT_DESKTOP "niri"
+    QT_QPA_PLATFORMTHEME "qt6ct"
+}
 
 input {
     keyboard {
@@ -28,7 +36,7 @@ input {
     mouse {
         // off
         // natural-scroll
-        // accel-speed 0.2
+        accel-speed -0.2
         accel-profile "flat"
         // scroll-method "no-scroll"
     }
@@ -45,7 +53,7 @@ input {
     }
 }
 
-/-output "eDP-1" {
+/-output "DP-3" {
     // Uncomment this line to disable this output.
     // off
 
@@ -55,10 +63,10 @@ input {
     // for the resolution.
     // If the mode is omitted altogether or is invalid, niri will pick one automatically.
     // Run `niri msg outputs` while inside a niri instance to list all outputs and their modes.
-    mode "1920x1080@120.030"
+    mode "1920x1080@144.0"
 
     // You can use integer or fractional scale, for example use 1.5 for 150% scale.
-    scale 2
+    scale 1
 
     // Transform allows to rotate the output counter-clockwise, valid values are:
     // normal, 90, 180, 270, flipped, flipped-90, flipped-180 and flipped-270.
@@ -73,7 +81,7 @@ input {
     // so to put another output directly adjacent to it on the right, set its x to 1920.
     // If the position is unset or results in an overlap, the output is instead placed
     // automatically.
-    position x=1280 y=0
+    position x=0 y=0
 }
 
 layout {
@@ -120,7 +128,7 @@ layout {
 
 cursor {
     xcursor-theme "catppuccin-mocha-dark-cursors"
-    xcursor-size 20
+    xcursor-size 24
 }
 
 hotkey-overlay {
@@ -134,7 +142,7 @@ hotkey-overlay {
 // After enabling or disabling this, you need to restart the apps for this to take effect.
 prefer-no-csd
 
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+screenshot-path "~/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 animations {
     // off

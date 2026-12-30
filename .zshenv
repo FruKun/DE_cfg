@@ -10,3 +10,7 @@ export VISUAL="nvim"
 export HISTFILE="$HOME/.zhistory" 
 export HISTSIZE=10000                   # Maximum events for internal history
 export SAVEHIST=10000                   # Maximum events in history file
+
+export VCPKG_ROOT="$HOME/vcpkg"
+export PATH="$VCPKG_ROOT:$PATH"
+
